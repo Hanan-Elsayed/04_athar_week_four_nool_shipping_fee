@@ -28,3 +28,11 @@
 - **Prompt:**
   > Implement step 1 of the plan only: create shipping.py with ShippingError and shipping_fee(governorate, weight_kg, order_total) as described in SPEC.md. Do not add the CSV command yet. Do not change SPEC.md, the tests or any other file. Then run: python -m pytest
 - **Result:** Accepted — 47 lines, Decimal + ROUND_CEILING. pytest: 10 passed, 1 failed (CSV command test, expected: not built yet). Read the whole file; no changes needed.
+
+
+## 4 — Build step 2: CSV command
+- **Mode:** Inline suggestions
+- **Model:** gpt-41-copilot (inline completions model, seen in the Copilot Chat output log)
+- **Prompt (what I typed before accepting suggestions):**
+  > The docstring `"""Read the orders CSV at path and print one line per order, as in SPEC.md."""`, the comment `# read each row with csv.DictReader and print the fee for each order`, then `with`. Copilot completed the with/for/try block. No suggestion appeared after `if __name__ == "__main__":`, so I typed `sys.exit(main(sys.argv[1]))` myself.
+- **Result:** Edited — accepted the with/for/try block, then fixed 4 problems: missing `:` (SyntaxError), no `encoding` (UnicodeDecodeError on Arabic names with Python 3.13 on Windows), wrong output format, and a bad number crashing the whole run.

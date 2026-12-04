@@ -12,7 +12,8 @@ error) for each order.
 - Command: `python shipping.py orders.csv`
   - CSV (UTF-8) columns: `order_id, customer_name, governorate, weight_kg, order_total`
   - Prints one line per order: `ORD-001: 60.00 EGP` or `ORD-005: ERROR UNKNOWN_GOVERNORATE`
-  - A bad row prints an error line; the command carries on with the next row.
+    - A bad row prints an error line; the command carries on with the next row.
+    - A weight or total that is not a number prints `ORD-xxx: ERROR INVALID_NUMBER`.
 
 ## Rules
 1. Zone 1 = 50 EGP: Cairo, Giza
