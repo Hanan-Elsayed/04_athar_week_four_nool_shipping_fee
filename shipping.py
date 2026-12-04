@@ -49,8 +49,7 @@ def shipping_fee(
 
 def main(path: str) -> int:
     """Read the orders CSV at path and print one line per order, as in SPEC.md."""
-    with open(path, newline="") as csvfile:
-    
+    with open(path, encoding="utf-8", newline="") as csvfile:    
         reader = csv.DictReader(csvfile)
         for row in reader:
             try:
