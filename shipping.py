@@ -1,3 +1,5 @@
+import csv
+import sys
 from decimal import Decimal, ROUND_CEILING
 
 
@@ -44,3 +46,31 @@ def shipping_fee(
         (weight_kg - Decimal("2")).to_integral_value(rounding=ROUND_CEILING),
     )
     return (base_fee + extra_kg * Decimal("10")).quantize(Decimal("0.01"))
+
+def main(path: str) -> int:
+    """Read the orders CSV at path and print one line per order, as in SPEC.md."""
+    with open(path, newline="") as csvfile
+    
+        reader = csv.DictReader(csvfile)
+        for row in reader:
+            try:
+                fee = shipping_fee(
+                    row["governorate"],
+                    Decimal(row["weight_kg"]),
+                    Decimal(row["order_total"]),
+                )
+                print(fee)
+            except ShippingError as e:
+                print(e.code)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1]))
+
+
+
+    
+            
+    
+
+
