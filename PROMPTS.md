@@ -21,3 +21,10 @@
 - **Prompt:**
   > Read SPEC.md, .github/copilot-instructions.md and tests/test_shipping.py. Propose a short plan for shipping.py, built in 2 small steps: (1) ShippingError and the shipping_fee() function, (2) the command that reads orders.csv and prints one line per order. Keep the module under 150 lines. Do not write or change any files yet.
 - **Result:** Accepted — 2-step plan: shipping_fee() with Decimal and validation before free shipping, then the UTF-8 CSV command. No repo files changed.
+
+## 3 — Build step 1: shipping_fee()
+- **Mode:** Agent (Interactive)
+- **Model:** Copilot Fusion (write the model it says it selected)
+- **Prompt:**
+  > Implement step 1 of the plan only: create shipping.py with ShippingError and shipping_fee(governorate, weight_kg, order_total) as described in SPEC.md. Do not add the CSV command yet. Do not change SPEC.md, the tests or any other file. Then run: python -m pytest
+- **Result:** Accepted — 47 lines, Decimal + ROUND_CEILING. pytest: 10 passed, 1 failed (CSV command test, expected: not built yet). Read the whole file; no changes needed.
