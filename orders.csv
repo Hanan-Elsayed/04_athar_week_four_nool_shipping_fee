@@ -1,0 +1,31 @@
+order_id,customer_name,governorate,weight_kg,order_total
+ORD-001,Omar Ali,Cairo,2.00,1726.21
+ORD-002,Layla Mahmoud,Sharqia,2.01,691.96
+ORD-003,Omar Ali,Assiut,0.50,1500.00
+ORD-004,Omar Ali,  gIZa  ,1.50,128.11
+ORD-005,Mariam Hassan,Damietta,4.00,1374.75
+ORD-006,Layla Mahmoud,Minya,0,1149.74
+ORD-007,Nour El-Din,Assiut,2.00,67.03
+ORD-008,Nour El-Din,Dakahlia,2.00,778.42
+ORD-009,Omar Ali,Sohag,1.00,317.93
+ORD-010,فاطمة حسن,Monufia,0.50,991.04
+ORD-011,عمر محمود,Qalyubia,2.50,1962.94
+ORD-012,يوسف أحمد,Qena,1.50,256.56
+ORD-013,Omar Ali,Giza,1.50,1896.99
+ORD-014,Omar Ali,Beheira,1.00,808.61
+ORD-015,يوسف أحمد,Minya,2.00,1046.47
+ORD-016,فاطمة حسن,Qena,1.50,476.38
+ORD-017,يوسف أحمد,Alexandria,1.25,1806.82
+ORD-018,Layla Mahmoud,Gharbia,3.25,1450.21
+ORD-019,يوسف أحمد,Beheira,2.00,1044.71
+ORD-020,Layla Mahmoud,Giza,2.00,196.63
+ORD-021,يوسف أحمد,Alexandria,1.50,1101.62
+ORD-022,فاطمة حسن,Dakahlia,3.25,1536.82
+ORD-023,عمر محمود,Sharqia,1.99,1087.12
+ORD-024,Layla Mahmoud,Monufia,2.50,416.03
+ORD-025,مريم علي,Qena,1.50,1579.69
+ORD-026,عمر محمود,Alexandria,0.50,412.62
+ORD-027,Nour El-Din,Gharbia,2.50,337.43
+ORD-028,Omar Ali,Sohag,2.50,1613.45
+ORD-029,عمر محمود,Matrouh,1.99,1612.08
+ORD-030,Mariam Hassan,Qalyubia,4.00,1500.24
