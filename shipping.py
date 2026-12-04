@@ -1,7 +1,6 @@
 import csv
 import sys
-from decimal import Decimal, ROUND_CEILING
-
+from decimal import Decimal, InvalidOperation, ROUND_CEILING
 
 class ShippingError(Exception):
     def __init__(self, code: str) -> None:
@@ -61,6 +60,8 @@ def main(path: str) -> int:
                 print(f"{row['order_id']}: {fee} EGP")
             except ShippingError as e:
                 print(f"{row['order_id']}: ERROR {e.code}")
+            except InvalidOperation:
+                print(f"{row['order_id']}: ERROR INVALID_NUMBER")
 
 
 if __name__ == "__main__":
