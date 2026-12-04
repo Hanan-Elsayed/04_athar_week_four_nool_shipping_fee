@@ -14,3 +14,10 @@
   order_total exactly 1500.00; governorate "  gIZa  " with odd spacing and case;
   an unknown governorate "Damietta"; weight 0
 - **Result:** Edited — script ran and was deterministic, but ORD-001 (weight 2.0) got total 1726.21, so free shipping hid the weight rule. I set its total to 300.00 by hand.
+
+## 2 — Plan the module
+- **Mode:** Plan
+- **Model:** - **Model:** Copilot Fusion (auto-selected GPT-6 Luna)
+- **Prompt:**
+  > Read SPEC.md, .github/copilot-instructions.md and tests/test_shipping.py. Propose a short plan for shipping.py, built in 2 small steps: (1) ShippingError and the shipping_fee() function, (2) the command that reads orders.csv and prints one line per order. Keep the module under 150 lines. Do not write or change any files yet.
+- **Result:** Accepted — 2-step plan: shipping_fee() with Decimal and validation before free shipping, then the UTF-8 CSV command. No repo files changed.
