@@ -54,6 +54,7 @@ def main():
         )
 
     rows[0]["weight_kg"] = "2.00"
+    rows[0]["order_total"] = "300.00"  # below 1500 so free shipping doesn't hide the 2.0 kg rule
     rows[1]["weight_kg"] = "2.01"
     rows[2]["order_total"] = "1500.00"
     rows[3]["governorate"] = "  gIZa  "
