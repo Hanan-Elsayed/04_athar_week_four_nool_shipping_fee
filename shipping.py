@@ -58,9 +58,9 @@ def main(path: str) -> int:
                     Decimal(row["weight_kg"]),
                     Decimal(row["order_total"]),
                 )
-                print(fee)
+                print(f"{row['order_id']}: {fee} EGP")
             except ShippingError as e:
-                print(e.code)
+                print(f"{row['order_id']}: ERROR {e.code}")
 
 
 if __name__ == "__main__":
